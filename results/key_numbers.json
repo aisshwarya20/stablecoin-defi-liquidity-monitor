@@ -1,0 +1,98 @@
+{
+  "data_end": "2026-05-23",
+  "year_ago": "2025-05-23",
+  "total_supply_now_b": 278.9,
+  "total_supply_year_ago_b": 226.3,
+  "total_growth_pct": 23.2,
+  "total_added_b": 52.5,
+  "USDT_now_b": 193.0,
+  "USDT_growth_pct": 23.8,
+  "USDC_now_b": 72.6,
+  "USDC_growth_pct": 23.8,
+  "usdt_plus_usdc_share_now_pct": 95.2,
+  "USDT_share_now_pct": 69.2,
+  "USDT_share_year_ago_pct": 68.9,
+  "biggest_month_total": "2021-05",
+  "biggest_month_total_added_b": 21.6,
+  "total_supply_2025_10_31_b": 277.9,
+  "total_growth_since_oct_b": 1.0,
+  "total_growth_since_oct_pct": 0.3,
+  "total_growth_yearago_to_oct_b": 51.6,
+  "total_peak_b": 282.1,
+  "total_peak_date": "2026-05-07",
+  "USDT_change_since_oct_b": 7.2,
+  "USDC_change_since_oct_b": -1.0,
+  "USDe_change_since_oct_b": -5.1,
+  "usde_peak_b": 14.8,
+  "usde_peak_date": "2025-10-04",
+  "usde_now_b": 4.4,
+  "usde_drop_from_peak_pct": -70.0,
+  "usdt_eth_overtook_tron_last": "2025-08-27",
+  "usdt_eth_supply_now_b": 97.1,
+  "usdt_trx_supply_now_b": 89.4,
+  "usdt_tron_transfers_multiple": 3.6,
+  "usdt_tron_addresses_multiple": 4.4,
+  "usdt_eth_avg_daily_transfers_k": 668,
+  "usdt_trx_avg_daily_transfers_k": 2431,
+  "usdc_other_chains_share_2022_pct": 9.3,
+  "usdc_other_chains_share_2024_pct": 21.7,
+  "usdc_other_chains_share_now_pct": 26.7,
+  "usdc_other_chains_peak_pct": 34.8,
+  "usdc_other_chains_peak_date": "2025-10-12",
+  "usdc_other_biggest_one_day_drop_b": -3.3,
+  "usdc_other_biggest_one_day_drop_date": "2024-02-15",
+  "usdc_eth_share_now_pct": 72.7,
+  "usdc_svb_low_price": 0.9706,
+  "usdc_svb_low_date": "2023-03-11",
+  "usdc_pre_svb_supply_b": 47.5,
+  "usdc_2023_04_30_supply_b": 34.8,
+  "usdc_drop_by_apr30_pct": -26.7,
+  "usdc_trough_b": 27.9,
+  "usdc_trough_date": "2024-02-22",
+  "usdc_back_above_pre_svb": "2025-01-21",
+  "busd_2023_02_12_b": 16.1,
+  "busd_2023_12_31_b": 1.01,
+  "busd_drop_2023_pct": -93.7,
+  "peg_last12": {
+    "BUSD": {
+      "days": 365,
+      "within_25bps": 72.9,
+      "worst_bps": 16846.5
+    },
+    "DAI": {
+      "days": 365,
+      "within_25bps": 99.5,
+      "worst_bps": 66.5
+    },
+    "FDUSD": {
+      "days": 365,
+      "within_25bps": 85.2,
+      "worst_bps": -42.2
+    },
+    "PYUSD": {
+      "days": 365,
+      "within_25bps": 100.0,
+      "worst_bps": -17.8
+    },
+    "TUSD": {
+      "days": 365,
+      "within_25bps": 66.6,
+      "worst_bps": -97.1
+    },
+    "USDC": {
+      "days": 365,
+      "within_25bps": 100.0,
+      "worst_bps": -8.5
+    },
+    "USDT": {
+      "days": 365,
+      "within_25bps": 100.0,
+      "worst_bps": -22.9
+    },
+    "USDe": {
+      "days": 365,
+      "within_25bps": 100.0,
+      "worst_bps": -24.6
+    }
+  }
+}

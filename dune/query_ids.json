@@ -1,0 +1,9 @@
+{
+  "_how_to": "After saving each query on dune.com, copy the number from its address (dune.com/queries/1234567) and paste it here.",
+  "01_ethereum_mint_burn": null,
+  "02_multichain_transfer_activity": null,
+  "03_whale_transfers": null,
+  "04_cex_stablecoin_flows": null,
+  "05_dex_stablecoin_share": null,
+  "06_top_stablecoin_pools": null
+}
